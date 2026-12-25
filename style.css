@@ -1,0 +1,31 @@
+.gradio-container {max-width:1100px!important;margin:auto!important;padding:24px 18px!important}
+.hero,.wave,.dial,.dial strong{display:flex;align-items:center}
+.hero{justify-content:space-between;background:linear-gradient(105deg,#102537,#103d43);padding:28px 34px;border-radius:22px;margin-bottom:6px;gap:16px}
+.hero small{font:700 11px Arial;letter-spacing:2.4px;color:#80ead6}
+.hero h1{font:700 clamp(30px,4vw,46px)/1.15 Arial!important;letter-spacing:-1.6px;margin:8px 0!important;color:white!important}
+.hero p{color:#d2e4e7!important;font-size:15px!important}
+.wave{gap:4px;margin-right:18px}
+.wave i{width:4px;background:#77edcf;border-radius:5px}
+.wave i:nth-child(3n){opacity:.6}
+#panels{gap:18px;align-items:stretch}
+#panels .inkpanel{border:1px solid var(--border-color-primary);border-radius:20px;padding:22px!important;background:var(--block-background-fill);box-shadow:0 5px 20px #10253708}
+.title,.result h2{font-size:21px!important;font-weight:700!important;letter-spacing:-.6px}
+#note p,.result p,aside p{font-size:14px!important;color:var(--body-text-color)!important;line-height:1.55}
+#run{background:#087468;color:white;border:0}
+#run:hover{background:#045b52}
+.result{text-align:center;padding:26px 8px}
+.result p{max-width:335px;margin:8px auto 0!important}
+.dial,.dial strong{border-radius:50%;justify-content:center}
+.dial{width:164px;height:164px;background:conic-gradient(#10a58d var(--score),#94a3b835 0);margin:0 auto 22px}
+.dial strong{width:142px;height:142px;background:var(--block-background-fill);font:700 32px Arial;letter-spacing:-1px}
+aside{background:#0d948812;padding:18px;border-radius:14px}
+aside p{margin-top:5px!important}
+.passages{max-height:300px;overflow:auto}
+.passages details{border-top:1px solid var(--border-color-primary);padding:12px 4px}
+.passages summary{cursor:pointer;font-weight:600}
+.passages b{float:right}
+.passages p{padding:10px 0;overflow-wrap:anywhere;line-height:1.6}
+@media(max-width:760px){.wave{display:none}.hero{padding:22px}#panels .inkpanel{padding:15px!important}.gradio-container{padding:10px!important}#panels{flex-direction:column}}
+#panels .inkpanel{background:var(--block-background-fill)!important;border:1px solid #94a3b840!important}
+#actions button{font-size:15px!important}
+@media(max-width:760px){#actions #run{min-width:100%!important}#panels .inkpanel{min-width:0!important}.gradio-container{width:100%!important}#panels{gap:12px}}
